@@ -486,17 +486,19 @@
     items.forEach(function(el){ io.observe(el); });
   })();
 
-  /* ===== 留言板：giscus 加载后隐藏占位 ===== */
+  /* ===== 留言板：giscus iframe 就绪后隐藏占位 ===== */
   (function(){
     var holder = document.getElementById("commentsLoading");
     if (!holder) return;
-    window.addEventListener("message", function(e){
-      var d = e.data;
-      if (!d || typeof d !== "object") return;
-      var hit = false;
-      for (var k in d) { if (k.indexOf("giscus") === 0) { hit = true; break; } }
-      if (hit && holder.parentNode) { holder.parentNode.removeChild(holder); }
-    });
+    var n = 0;
+    var t = setInterval(function(){
+      n++;
+      if (document.querySelector("iframe.giscus-frame") && holder.parentNode) {
+        holder.parentNode.removeChild(holder);
+        clearInterval(t);
+      }
+      if (n > 75) clearInterval(t);
+    }, 400);
   })();
 </script>
 
