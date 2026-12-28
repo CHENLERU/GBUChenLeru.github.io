@@ -1,4 +1,5 @@
 /*! giscus 主题：对齐陈乐儒主页配色（#0b0f1c / #141b33 / #33e0c8） */
+html,body{background-color:#0b0f1c;color:#e8ecf8;}
 main{
   --color-prettylights-syntax-comment:#93a0c0;
   --color-prettylights-syntax-constant:#7fe9dc;
