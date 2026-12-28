@@ -1,0 +1,93 @@
+/*! giscus 主题：对齐陈乐儒主页配色（#0b0f1c / #141b33 / #33e0c8） */
+main{
+  --color-prettylights-syntax-comment:#93a0c0;
+  --color-prettylights-syntax-constant:#7fe9dc;
+  --color-prettylights-syntax-entity:#ffc27a;
+  --color-prettylights-syntax-storage-modifier-import:#e8ecf8;
+  --color-prettylights-syntax-entity-tag:#7fe9dc;
+  --color-prettylights-syntax-keyword:#ff9f3c;
+  --color-prettylights-syntax-string:#8ad7ff;
+  --color-prettylights-syntax-variable:#ffb067;
+  --color-prettylights-syntax-brackethighlighter-unmatched:#ff6b6b;
+  --color-prettylights-syntax-invalid-illegal-text:#0b0f1c;
+  --color-prettylights-syntax-invalid-illegal-bg:#ff6b6b;
+  --color-prettylights-syntax-carriage-return-text:#0b0f1c;
+  --color-prettylights-syntax-carriage-return-bg:#ff9f3c;
+  --color-prettylights-syntax-string-regexp:#7fe9dc;
+  --color-prettylights-syntax-markup-list:#ffc27a;
+  --color-prettylights-syntax-markup-heading:#33e0c8;
+  --color-prettylights-syntax-markup-italic:#e8ecf8;
+  --color-prettylights-syntax-markup-bold:#e8ecf8;
+  --color-prettylights-syntax-markup-deleted-text:#ffdcd7;
+  --color-prettylights-syntax-markup-deleted-bg:#67060c;
+  --color-prettylights-syntax-markup-inserted-text:#aff5b4;
+  --color-prettylights-syntax-markup-inserted-bg:#033a16;
+  --color-prettylights-syntax-markup-changed-text:#ffdfb6;
+  --color-prettylights-syntax-markup-changed-bg:#5a1e02;
+  --color-prettylights-syntax-markup-ignored-text:#e8ecf8;
+  --color-prettylights-syntax-markup-ignored-bg:#1158c7;
+  --color-prettylights-syntax-meta-diff-range:#ffc27a;
+  --color-prettylights-syntax-brackethighlighter-angle:#93a0c0;
+  --color-prettylights-syntax-sublimelinter-gutter-mark:#5a6a8c;
+  --color-prettylights-syntax-constant-other-reference-link:#8ad7ff;
+
+  --color-btn-text:#e8ecf8;
+  --color-btn-bg:#141b33;
+  --color-btn-border:#232c4d;
+  --color-btn-shadow:0 0 #0000;
+  --color-btn-inset-shadow:0 0 #0000;
+  --color-btn-hover-bg:#1a2240;
+  --color-btn-hover-border:#33e0c8;
+  --color-btn-active-bg:#1a2240;
+  --color-btn-active-border:#33e0c8;
+  --color-btn-selected-bg:#10162b;
+  --color-btn-primary-text:#062a26;
+  --color-btn-primary-bg:#33e0c8;
+  --color-btn-primary-border:#33e0c8;
+  --color-btn-primary-shadow:0 0 #0000;
+  --color-btn-primary-inset-shadow:0 0 #0000;
+  --color-btn-primary-hover-bg:#4ff0d8;
+  --color-btn-primary-hover-border:#4ff0d8;
+  --color-btn-primary-selected-bg:#22b8a4;
+  --color-btn-primary-selected-shadow:0 0 #0000;
+  --color-btn-primary-disabled-text:#062a2666;
+  --color-btn-primary-disabled-bg:#33e0c866;
+  --color-btn-primary-disabled-border:#33e0c866;
+
+  --color-action-list-item-default-hover-bg:#232c4d66;
+  --color-segmented-control-bg:#232c4d66;
+  --color-segmented-control-button-bg:#0b0f1c;
+  --color-segmented-control-button-selected-border:#33e0c8;
+
+  --color-fg-default:#e8ecf8;
+  --color-fg-muted:#93a0c0;
+  --color-fg-subtle:#6f7d9e;
+  --color-canvas-default:#0b0f1c;
+  --color-canvas-overlay:#141b33;
+  --color-canvas-inset:#0a0e19;
+  --color-canvas-subtle:#141b33;
+  --color-border-default:#232c4d;
+  --color-border-muted:#1b2440;
+  --color-neutral-muted:#232c4d99;
+  --color-accent-fg:#33e0c8;
+  --color-accent-emphasis:#22b8a4;
+  --color-accent-muted:#33e0c866;
+  --color-accent-subtle:#33e0c81a;
+  --color-success-fg:#4fd08a;
+  --color-attention-fg:#ff9f3c;
+  --color-attention-muted:#ff9f3c66;
+  --color-attention-subtle:#ff9f3c26;
+  --color-danger-fg:#ff6b6b;
+  --color-danger-muted:#ff6b6b66;
+  --color-danger-subtle:#ff6b6b1a;
+  --color-primer-shadow-inset:0 0 #0000;
+  --color-scale-gray-7:#141b33;
+  --color-scale-blue-8:#10303a;
+
+  --color-social-reaction-bg-hover:#141b33;
+  --color-social-reaction-bg-reacted-hover:#10303a;
+}
+
+main .gsc-loading-image{
+  background-image:none;
+}
